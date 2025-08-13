@@ -1,0 +1,99 @@
+* {
+    margin: 0px;
+    padding: 0px;
+
+}
+
+#homepage {
+    background-color: rgb(224, 224, 200);
+    width: 100%;
+    height: 650px;
+    display: flex;
+    justify-content: space-between;
+
+
+
+
+}
+
+
+.hometext {
+
+    padding: 200px;
+
+}
+
+#raja {
+    color: green;
+    font-family: "Fjalla One", sans-serif;
+    font-size: 80px;
+}
+
+
+.homeimage {
+    margin-right: 40px;
+    margin-top: 120px;
+}
+
+.item {
+    padding: 40px;
+    text-align: center;
+    font-size: 60px;
+    font-family: "Pacifico", cursive;
+
+}
+
+
+
+.staff {
+    text-align: center;
+    margin: 60px;
+    font-family: "Mulish", sans-serif;
+    font-size: 60px;
+    color: white;
+    width: 100%;
+    padding-bottom: -40px;
+    
+
+}
+
+.staffback{
+    background-color: rgb(7, 7, 15);
+}
+
+#contact{
+    text-align: center;
+    margin: 60px;
+   
+}
+
+
+
+.infologo{
+    display: flex;
+   justify-content: center;
+   gap: 6px;
+   font-size: 30px;
+   
+}
+
+.contactbackground{
+     width: 100%;
+    background-color: #dfd984;
+    height: 200px;
+   
+}
+
+
+
+.CONTACThead{
+    font-size: 60px;
+    font-weight: 800;
+}
+
+
+.copyright{
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 40px;
+}
